@@ -160,8 +160,8 @@
 
 <p align="center">
 <samp>
-<i>"Simplicity is prerequisite for reliability."</i><br/>
-<sub>— Edsger Dijkstra</sub><br/>
+<i>"Premature optimization is the root of all evil."</i><br/>
+<sub>— Donald Knuth</sub><br/>
 <sub><sup>🔄 Updates daily · 每日更新 · Powered by GitHub Actions</sup></sub>
 </samp>
 </p>
