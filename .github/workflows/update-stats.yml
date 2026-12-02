@@ -75,9 +75,13 @@ jobs:
           content = path.read_text(encoding="utf-8")
           replacement = f'''<!-- STATS-START -->
           <p align="center">
-          <strong>{os.environ["REPOS"]}</strong> 公开仓库 · <strong>{os.environ["STARS"]}</strong> Public Stars · <strong>{os.environ["COMMITS"]}</strong> 过去一年 Commits · <strong>{os.environ["MERGED_PRS"]}</strong> 合并 PR · <strong>{os.environ["FOLLOWERS"]}</strong> Followers
+          <a href="https://github.com/ZhouYinLong-lab?tab=repositories"><img src="https://img.shields.io/badge/Repos-{os.environ["REPOS"]}-059669?style=flat-square&labelColor=0D1117" alt="Public Repos" /></a>
+          <a href="https://github.com/ZhouYinLong-lab?tab=repositories"><img src="https://img.shields.io/badge/Stars-{os.environ["STARS"]}-0D9488?style=flat-square&labelColor=0D1117" alt="Public Stars" /></a>
+          <a href="https://github.com/ZhouYinLong-lab"><img src="https://img.shields.io/badge/Commits_%281y%29-{os.environ["COMMITS"]}-059669?style=flat-square&labelColor=0D1117" alt="Commits in past year" /></a>
+          <a href="https://github.com/pulls?q=is%3Apr+author%3AZhouYinLong-lab+is%3Amerged"><img src="https://img.shields.io/badge/Merged_PRs-{os.environ["MERGED_PRS"]}-0D9488?style=flat-square&labelColor=0D1117" alt="Merged PRs" /></a>
+          <a href="https://github.com/ZhouYinLong-lab?tab=followers"><img src="https://img.shields.io/badge/Followers-{os.environ["FOLLOWERS"]}-059669?style=flat-square&labelColor=0D1117" alt="Followers" /></a>
           </p>
-          <p align="center"><sub>由 GitHub Actions 每周从 GitHub API 获取并更新</sub></p>
+          <p align="center"><sub>由 GitHub Actions 每周从 GitHub API 自动同步</sub></p>
           <!-- STATS-END -->'''
           replacement = "\n".join(line.strip() for line in replacement.splitlines())
           updated, count = re.subn(

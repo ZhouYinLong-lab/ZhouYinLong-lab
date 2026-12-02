@@ -21,14 +21,25 @@ jobs:
       - name: Check out profile README
         uses: actions/checkout@v4
 
+      - name: Install Pillow for thumbnail cropping
+        run: python3 -m pip install --quiet Pillow
+
       - name: Fetch RSS and update README
         run: |
           python3 <<'PY'
+          import email.utils
           import html
+          import io
           import re
           import urllib.request
           import xml.etree.ElementTree as ET
           from pathlib import Path
+
+          try:
+              from PIL import Image, ImageOps
+          except ImportError:
+              Image = None
+              ImageOps = None
 
           rss_url = "https://zylatent.com/rss.xml"
           request = urllib.request.Request(rss_url, headers={"User-Agent": "github-actions"})
@@ -37,20 +48,55 @@ jobs:
 
           fallback_cover = "https://zylatent.com/img/liu.png"
           media_namespace = "http://search.yahoo.com/mrss/"
+          thumb_dir = Path("assets/blog")
+          thumb_dir.mkdir(parents=True, exist_ok=True)
+
           posts = []
-          for item in root.findall("./channel/item")[:3]:
-              title = html.escape((item.findtext("title") or "").strip())
+          for idx, item in enumerate(root.findall("./channel/item")[:3], start=1):
+              raw_title = (item.findtext("title") or "").strip()
+              title = html.escape(raw_title)
               link = html.escape((item.findtext("link") or "").strip(), quote=True)
               description = html.escape((item.findtext("description") or "").strip())
+
+              pub_date_raw = (item.findtext("pubDate") or "").strip()
+              pub_date = ""
+              if pub_date_raw:
+                  try:
+                      pub_date = email.utils.parsedate_to_datetime(pub_date_raw).strftime("%Y-%m-%d")
+                  except Exception:
+                      pub_date = ""
+
               cover_node = item.find(f"{{{media_namespace}}}content")
-              cover = cover_node.attrib.get("url", "").strip() if cover_node is not None else ""
-              if not cover:
+              cover_url = cover_node.attrib.get("url", "").strip() if cover_node is not None else ""
+              if not cover_url:
                   enclosure = item.find("enclosure")
-                  cover = enclosure.attrib.get("url", "").strip() if enclosure is not None else ""
-              cover = cover or fallback_cover
-              cover = html.escape(cover, quote=True)
+                  cover_url = enclosure.attrib.get("url", "").strip() if enclosure is not None else ""
+              cover_url = cover_url or fallback_cover
+
+              thumb_src = html.escape(cover_url, quote=True)
+              is_cropped = False
+              if Image is not None and ImageOps is not None:
+                  try:
+                      img_req = urllib.request.Request(cover_url, headers={"User-Agent": "github-actions"})
+                      with urllib.request.urlopen(img_req, timeout=20) as img_resp:
+                          img_bytes = img_resp.read()
+                      with Image.open(io.BytesIO(img_bytes)) as im:
+                          im = ImageOps.exif_transpose(im).convert("RGB")
+                          thumb = ImageOps.fit(
+                              im,
+                              (360, 202),
+                              method=Image.Resampling.LANCZOS,
+                              centering=(0.5, 0.45),
+                          )
+                          thumb_path = thumb_dir / f"post-{idx}.webp"
+                          thumb.save(thumb_path, format="WEBP", quality=86, method=6)
+                      thumb_src = f"./assets/blog/post-{idx}.webp"
+                      is_cropped = True
+                  except Exception as exc:
+                      print(f"Warning: failed to crop cover {cover_url}: {exc}")
+
               if title and link:
-                  posts.append((title, link, description, cover))
+                  posts.append((title, link, description, pub_date, thumb_src, is_cropped))
 
           if not posts:
               raise SystemExit("No blog posts found in RSS feed")
@@ -59,21 +105,27 @@ jobs:
               "<!-- BLOG-START -->",
               "<table>",
           ]
-          for title, link, description, cover in posts:
+          for title, link, description, pub_date, thumb_src, is_cropped in posts:
+              img_tag = (
+                  f'<img src="{thumb_src}" width="180" height="101" alt="{title}" />'
+                  if is_cropped
+                  else f'<img src="{thumb_src}" height="101" alt="{title}" />'
+              )
               lines.extend([
                   "<tr>",
-                  '<td width="180" valign="top">',
-                  f'<a href="{link}"><img src="{cover}" width="180" alt="Article cover" /></a>',
+                  '<td width="196" align="center" valign="middle">',
+                  f'<a href="{link}">{img_tag}</a>',
                   "</td>",
-                  '<td valign="top">',
+                  '<td valign="middle">',
                   f'<a href="{link}"><strong>{title}</strong></a><br/>',
+                  *([f"<sub>{pub_date}</sub><br/>"] if pub_date else []),
                   description,
                   "</td>",
                   "</tr>",
               ])
           lines.extend([
               "</table>",
-              '<sub>来自 <a href="https://zylatent.com/rss.xml">寒柳别苑 RSS</a> · 由 GitHub Actions 自动更新</sub>',
+              '<p align="right"><sub>来自 <a href="https://zylatent.com/rss.xml">寒柳别苑 RSS</a> · 由 GitHub Actions 每日自动更新</sub></p>',
               "<!-- BLOG-END -->",
           ])
           replacement = "\n".join(lines)
@@ -93,13 +145,13 @@ jobs:
 
       - name: Commit updated blog posts
         run: |
-          if git diff --quiet -- README.md; then
+          if [ -z "$(git status --porcelain -- README.md assets/blog)" ]; then
             echo "Latest blog posts are already current."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md assets/blog
           git commit -m "ci: refresh latest blog posts"
           git push

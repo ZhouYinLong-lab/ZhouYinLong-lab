@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="柳含知 · Liu HanZhi — Nanjing University Student · AI / RL · Full-Stack · Developer Tools · Open Source">
+  <defs>
+    <!-- Crisp obsidian night-sky card for GitHub Light mode -->
+    <linearGradient id="skyBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070e14" />
+      <stop offset="50%" stop-color="#09161b" />
+      <stop offset="100%" stop-color="#081016" />
+    </linearGradient>
+
+    <!-- Subtle corner vignette -->
+    <radialGradient id="edgeFade" cx="50%" cy="48%" r="62%">
+      <stop offset="60%" stop-color="#070e14" stop-opacity="0" />
+      <stop offset="100%" stop-color="#070e14" stop-opacity="0.76" />
+    </radialGradient>
+
+    <!-- Deep ambient boreal emerald mist -->
+    <radialGradient id="auroraAmbient1" cx="38%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.38" />
+      <stop offset="45%" stop-color="#059669" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auroraAmbient2" cx="68%" cy="34%" r="42%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#0d9488" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#042f2e" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="auroraAmbient3" cx="52%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.24" />
+      <stop offset="60%" stop-color="#065f46" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#070e14" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Primary sweeping diagonal aurora curtain -->
+    <linearGradient id="ribbonMain" x1="8%" y1="92%" x2="92%" y2="8%">
+      <stop offset="0%" stop-color="#065f46" stop-opacity="0" />
+      <stop offset="18%" stop-color="#059669" stop-opacity="0.62" />
+      <stop offset="45%" stop-color="#34d399" stop-opacity="0.92" />
+      <stop offset="68%" stop-color="#2dd4bf" stop-opacity="0.76" />
+      <stop offset="88%" stop-color="#10b981" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Secondary luminous boreal emerald-lime arc -->
+    <linearGradient id="ribbonUpper" x1="12%" y1="15%" x2="88%" y2="80%">
+      <stop offset="0%" stop-color="#0d9488" stop-opacity="0" />
+      <stop offset="25%" stop-color="#10b981" stop-opacity="0.52" />
+      <stop offset="55%" stop-color="#4ade80" stop-opacity="0.66" />
+      <stop offset="82%" stop-color="#2dd4bf" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#064e3b" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Crisp glowing core filament along the aurora ridge -->
+    <linearGradient id="ribbonCore" x1="15%" y1="88%" x2="86%" y2="12%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0" />
+      <stop offset="28%" stop-color="#6ee7b7" stop-opacity="0.58" />
+      <stop offset="56%" stop-color="#a7f3d0" stop-opacity="0.86" />
+      <stop offset="80%" stop-color="#5eead4" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Title luminous cool-white to mint gradient -->
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#ecfdf5" />
+      <stop offset="100%" stop-color="#a7f3d0" />
+    </linearGradient>
+
+    <!-- Terminal card glowing emerald border -->
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.72" />
+      <stop offset="35%" stop-color="#34d399" stop-opacity="0.98" />
+      <stop offset="70%" stop-color="#2dd4bf" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.68" />
+    </linearGradient>
+
+    <!-- Terminal card inner surface -->
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c171d" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#0a1419" stop-opacity="0.85" />
+    </linearGradient>
+
+    <!-- Blur & glow filters -->
+    <filter id="blurWide" x="-25%" y="-35%" width="150%" height="170%">
+      <feGaussianBlur stdDeviation="28" />
+    </filter>
+    <filter id="blurSoft" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="15" />
+    </filter>
+    <filter id="blurCore" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="6.5" />
+    </filter>
+    <filter id="titleGlow" x="-10%" y="-25%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#34d399" flood-opacity="0.30" />
+    </filter>
+    <filter id="termGlow" x="-8%" y="-40%" width="116%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#10b981" flood-opacity="0.28" />
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="960" height="300" rx="18" />
+    </clipPath>
+
+    <style>
+      .sans {
+        font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+      }
+
+      @keyframes auroraFloatA {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.90; }
+        50% { transform: translate(14px, -7px) scale(1.025); opacity: 1; }
+      }
+      @keyframes auroraFloatB {
+        0%, 100% { transform: translate(0px, 0px) scale(1); opacity: 0.72; }
+        50% { transform: translate(-14px, 6px) scale(1.03); opacity: 0.92; }
+      }
+      @keyframes auroraPulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes cursorBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+
+      @keyframes line1 {
+        0%, 28% { opacity: 1; }
+        33%, 95% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes line2 {
+        0%, 31% { opacity: 0; }
+        35%, 61% { opacity: 1; }
+        66%, 100% { opacity: 0; }
+      }
+      @keyframes line3 {
+        0%, 64% { opacity: 0; }
+        68%, 94% { opacity: 1; }
+        99%, 100% { opacity: 0; }
+      }
+
+      .aurora-a { animation: auroraFloatA 12s ease-in-out infinite; transform-origin: 480px 150px; }
+      .aurora-b { animation: auroraFloatB 15s ease-in-out infinite; transform-origin: 480px 150px; }
+      .aurora-core { animation: auroraPulse 8s ease-in-out infinite; }
+      .status-dot { animation: dotPulse 3s ease-in-out infinite; }
+      .cursor { animation: cursorBlink 1.05s steps(1, end) infinite; }
+      .term-l1 { animation: line1 12s ease-in-out infinite; }
+      .term-l2 { animation: line2 12s ease-in-out infinite; }
+      .term-l3 { animation: line3 12s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .aurora-a, .aurora-b, .aurora-core, .status-dot, .cursor { animation: none; }
+        .term-l1 { animation: none; opacity: 1; }
+        .term-l2, .term-l3 { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Night sky base -->
+    <rect width="960" height="300" fill="url(#skyBg)" />
+
+    <!-- Ambient volumetric aurora glow -->
+    <rect width="960" height="300" fill="url(#auroraAmbient1)" />
+    <rect width="960" height="300" fill="url(#auroraAmbient2)" />
+    <rect width="960" height="300" fill="url(#auroraAmbient3)" />
+
+    <!-- Sweeping Aurora Borealis curtains -->
+    <g class="aurora-b" filter="url(#blurWide)">
+      <path d="M -40 45 C 140 15, 290 120, 490 92 C 675 66, 800 185, 1000 132 L 1000 198 C 785 245, 650 128, 475 156 C 280 186, 120 92, -40 128 Z" fill="url(#ribbonUpper)" />
+    </g>
+
+    <g class="aurora-a" filter="url(#blurSoft)">
+      <path d="M -60 285 C 125 225, 265 190, 445 142 C 620 95, 765 52, 995 -12 L 1010 56 C 785 118, 635 162, 465 208 C 285 256, 130 282, -55 332 Z" fill="url(#ribbonMain)" />
+    </g>
+
+    <!-- Luminous inner aurora ridge filament -->
+    <g class="aurora-core" filter="url(#blurCore)">
+      <path d="M 40 278 C 210 218, 355 178, 520 128 C 675 82, 790 42, 935 -4" fill="none" stroke="url(#ribbonCore)" stroke-width="11" stroke-linecap="round" />
+      <path d="M 140 16 C 310 68, 460 112, 665 86 C 770 73, 845 96, 945 128" fill="none" stroke="#6ee7b7" stroke-opacity="0.32" stroke-width="6" stroke-linecap="round" />
+    </g>
+
+    <!-- Subtle starfield specks -->
+    <g fill="#d1fae5">
+      <circle cx="92" cy="46" r="1.1" opacity="0.50" />
+      <circle cx="158" cy="84" r="0.8" opacity="0.36" />
+      <circle cx="224" cy="34" r="1.2" opacity="0.54" />
+      <circle cx="312" cy="52" r="0.8" opacity="0.34" />
+      <circle cx="648" cy="42" r="1.1" opacity="0.48" />
+      <circle cx="722" cy="68" r="0.9" opacity="0.38" />
+      <circle cx="814" cy="36" r="1.3" opacity="0.58" />
+      <circle cx="878" cy="86" r="0.9" opacity="0.40" />
+      <circle cx="118" cy="212" r="0.9" opacity="0.32" />
+      <circle cx="842" cy="224" r="1.1" opacity="0.44" />
+      <circle cx="764" cy="252" r="0.8" opacity="0.30" />
+      <circle cx="192" cy="264" r="0.8" opacity="0.28" />
+    </g>
+
+    <!-- Subtle edge depth vignette -->
+    <rect width="960" height="300" fill="url(#edgeFade)" />
+
+    <!-- Top subtle identity pill -->
+    <g transform="translate(372, 30)">
+      <rect x="0" y="0" width="216" height="26" rx="13" fill="#0d1a1f" fill-opacity="0.76" stroke="#34d399" stroke-opacity="0.38" stroke-width="1" />
+      <circle class="status-dot" cx="18" cy="13" r="3.5" fill="#34d399" />
+      <text x="115" y="17" text-anchor="middle" class="mono" font-size="11.5" fill="#a7f3d0" letter-spacing="0.25">ZhouYinLong-lab · NJU</text>
+    </g>
+
+    <!-- Main Hero Title -->
+    <text x="480" y="116" text-anchor="middle" class="sans" font-size="42" font-weight="700" fill="url(#titleGrad)" filter="url(#titleGlow)" letter-spacing="1.2">柳含知 · Liu HanZhi</text>
+
+    <!-- Subtitle -->
+    <text x="480" y="152" text-anchor="middle" class="sans" font-size="15" font-weight="500" fill="#cbd5e1" letter-spacing="0.35">Nanjing University Student · AI / RL · Full-Stack · Developer Tools · Open Source</text>
+
+    <!-- Glowing Aurora Terminal Focus Box -->
+    <g filter="url(#termGlow)">
+      <rect x="190" y="186" width="580" height="58" rx="12" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.35" />
+    </g>
+
+    <!-- Subtle inner terminal window highlight line -->
+    <line x1="206" y1="187.5" x2="754" y2="187.5" stroke="#a7f3d0" stroke-opacity="0.24" stroke-width="1" />
+
+    <!-- Animated Terminal Lines (inline cursor tspan is font-width independent) -->
+    <g class="term-l1">
+      <text x="218" y="220" class="mono" font-size="14.5" letter-spacing="0.15">
+        <tspan fill="#34d399" font-weight="700">$</tspan>
+        <tspan fill="#94a3b8"> focus </tspan>
+        <tspan fill="#10b981">-&gt;</tspan>
+        <tspan fill="#d1fae5" font-weight="600"> AI / RL · Full-Stack · Open Source</tspan>
+        <tspan class="cursor" fill="#34d399"> ▌</tspan>
+      </text>
+    </g>
+
+    <g class="term-l2">
+      <text x="218" y="220" class="mono" font-size="14.5" letter-spacing="0.15">
+        <tspan fill="#34d399" font-weight="700">$</tspan>
+        <tspan fill="#94a3b8"> whoami </tspan>
+        <tspan fill="#10b981">-&gt;</tspan>
+        <tspan fill="#d1fae5" font-weight="600"> Liu HanZhi @ Nanjing University</tspan>
+        <tspan class="cursor" fill="#34d399"> ▌</tspan>
+      </text>
+    </g>
+
+    <g class="term-l3">
+      <text x="218" y="220" class="mono" font-size="14.5" letter-spacing="0.15">
+        <tspan fill="#34d399" font-weight="700">$</tspan>
+        <tspan fill="#94a3b8"> status </tspan>
+        <tspan fill="#10b981">-&gt;</tspan>
+        <tspan fill="#d1fae5" font-weight="600"> building useful tools &amp; exploring AI</tspan>
+        <tspan class="cursor" fill="#34d399"> ▌</tspan>
+      </text>
+    </g>
+
+    <!-- Clean dark card border for light-mode GitHub pages -->
+    <rect x="0.75" y="0.75" width="958.5" height="298.5" rx="17.25" fill="none" stroke="#134e4a" stroke-opacity="0.55" stroke-width="1.5" />
+  </g>
+</svg>
