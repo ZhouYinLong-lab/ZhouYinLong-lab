@@ -13,12 +13,12 @@
   <a href="https://github.com/ZhouYinLong-lab"><img src="https://img.shields.io/badge/GitHub-ZhouYinLong--lab-0D9488?style=flat-square&labelColor=0D1117&logo=github&logoColor=5EEAD4" alt="GitHub" /></a>
 </p>
 
-## 关于我 / About Me
+## 关于我
 
 你好，我是 **柳含知（Liu HanZhi）**，本名 **周胤龙**，现就读于南京大学 **智能科学与技术** 专业。
 关注 **AI / 强化学习（RL）**、**全栈开发**与**开发者工具**；平时常用「柳含知」活跃于技术与开源社区，「周玄渊」用于 Bilibili、微信等内容平台。
 
-## 精选项目 / Featured Projects
+## 精选项目
 
 <table>
 <tr>
@@ -83,14 +83,14 @@
 </tr>
 </table>
 
-## 荣誉与竞赛 / Honors & Awards
+## 荣誉与竞赛
 
-| 时间 | 名称 | 级别 | 说明 |
-| :--- | :--- | :--- | :--- |
-| 2026 | **燕宝奖学金** | 校级高额 | 2025–2026 学年本科生高额奖学金；GPA **4.59 / 5.00**（专业前 **6.87%**），核心课《人工智能导论》98、《C语言程序设计基础》96.8、《高级程序设计》95.1 |
-| 2026 | **全国大学生数学建模竞赛 · 江苏赛区一等奖** | 省级 | 选做 B 题《无线电干扰源的快速自动定位与清除》，围绕移动载体的无线电测向定位，完成误差多边形交会定位、最优观测点选择与动态搜索清除路径规划建模求解 |
+| 时间 | 名称 | 说明 |
+| :--- | :--- | :--- |
+| 2026 | **燕宝奖学金** | 2025–2026 学年南京大学本科生高额奖学金 |
+| 2026 | **全国大学生数学建模竞赛 · 江苏赛区一等奖** | 选做 B 题《无线电干扰源的快速自动定位与清除》，完成测向交会定位、最优观测点选择与动态搜索清除路径规划建模求解 |
 
-## 最新文章 / Latest Articles
+## 最新文章
 
 <!-- BLOG-START -->
 <table>
@@ -128,7 +128,7 @@
 <p align="right"><sub>来自 <a href="https://zylatent.com/rss.xml">寒柳别苑 RSS</a> · 由 GitHub Actions 每日自动更新</sub></p>
 <!-- BLOG-END -->
 
-## 开源贡献 / Open Source
+## 开源贡献
 
 已合并至知名开源项目的代表性 PR，点击编号可查看具体改动：
 
@@ -140,7 +140,7 @@
 | **Model Context Protocol** · [#3019](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3019) | 更新 Goose 集成文档链接 |
 | **Apache HertzBeat** · [#4187](https://github.com/apache/hertzbeat/pull/4187) | 跨 16 个文件修正文档与代码注释中的 13 处问题 |
 
-## GitHub 数据 / GitHub Stats
+## GitHub 数据
 
 <!-- STATS-START -->
 <p align="center">
@@ -162,37 +162,6 @@
 </p>
 
 <p align="center"><sub>3D 贡献日历 · 由 GitHub Actions 每日生成</sub></p>
-
-<details>
-<summary><strong>每日一句与贡献图</strong></summary>
-
-<!-- QUOTE-START -->
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=8000&color=34D399&center=true&vCenter=true&width=700&lines=%F0%9F%92%AC+Daily+Random+Quote+%7C+%E6%AF%8F%E6%97%A5%E9%9A%8F%E6%9C%BA%E5%90%8D%E8%A8%80" />
-<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=8000&color=059669&center=true&vCenter=true&width=700&lines=%F0%9F%92%AC+Daily+Random+Quote+%7C+%E6%AF%8F%E6%97%A5%E9%9A%8F%E6%9C%BA%E5%90%8D%E8%A8%80" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=8000&color=34D399&center=true&vCenter=true&width=700&lines=%F0%9F%92%AC+Daily+Random+Quote+%7C+%E6%AF%8F%E6%97%A5%E9%9A%8F%E6%9C%BA%E5%90%8D%E8%A8%80" alt="Daily Random Quote" />
-</picture>
-</p>
-
-<p align="center">
-<samp>
-<i>"Premature optimization is the root of all evil."</i><br/>
-<sub>— Donald Knuth</sub><br/>
-<sub><sup>🔄 Updates daily · 每日更新 · Powered by GitHub Actions</sup></sub>
-</samp>
-</p>
-<!-- QUOTE-END -->
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZhouYinLong-lab/ZhouYinLong-lab/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZhouYinLong-lab/ZhouYinLong-lab/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/ZhouYinLong-lab/ZhouYinLong-lab/output/github-contribution-grid-snake.svg" alt="Contribution graph" />
-  </picture>
-</p>
-
-</details>
 
 <br />
 
