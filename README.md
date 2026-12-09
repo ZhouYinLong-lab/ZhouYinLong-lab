@@ -134,6 +134,7 @@
 
 | 项目 / PR | 贡献摘要 |
 | :--- | :--- |
+| **Dify Official Plugins** · [#4414](https://github.com/langgenius/dify-official-plugins/pull/4414) | 为 StepFun 插件新增 `Step 5` GA 模型支持及 5 档推理强度配置 |
 | **Cherry Studio** · [#26688](https://github.com/CherryHQ/cherry-studio/pull/26688) | 为 `zhipu:glm-5.1` 请求将出站 `temperature` 参数限制在 `[0, 1]` |
 | **Cherry Studio** · [#26633](https://github.com/CherryHQ/cherry-studio/pull/26633) | 为模型注册表新增 StepFun `step-5` GA 支持及 5 档推理强度配置 |
 | **Supabase** · [#47658](https://github.com/supabase/supabase/pull/47658) | 修正故障排查文档中的拼写错误 |
