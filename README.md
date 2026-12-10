@@ -96,7 +96,17 @@
 <table>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E8%AE%B0%E5%BD%95%E5%B9%B3%E5%B8%B8%E4%B8%80%E5%A4%A9/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="记录平常一天" /></a>
+<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="一个工人读历史的疑问" /></a>
+</td>
+<td valign="middle">
+<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><strong>一个工人读历史的疑问</strong></a><br/>
+<sub>2026-12-10</sub><br/>
+从底比斯到万里长城，追问史书没有记下的那些人。
+</td>
+</tr>
+<tr>
+<td width="196" align="center" valign="middle">
+<a href="https://zylatent.com/blog/%E8%AE%B0%E5%BD%95%E5%B9%B3%E5%B8%B8%E4%B8%80%E5%A4%A9/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="记录平常一天" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/%E8%AE%B0%E5%BD%95%E5%B9%B3%E5%B8%B8%E4%B8%80%E5%A4%A9/"><strong>记录平常一天</strong></a><br/>
@@ -106,22 +116,12 @@
 </tr>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/how-drug-molecules-are-found/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="一种药物分子是怎么找到的？" /></a>
+<a href="https://zylatent.com/blog/how-drug-molecules-are-found/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="一种药物分子是怎么找到的？" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/how-drug-molecules-are-found/"><strong>一种药物分子是怎么找到的？</strong></a><br/>
 <sub>2026-11-25</sub><br/>
 从齐多夫定和奈非那韦的真实研发过程出发，拆开筛选、机制验证、结构设计和人工智能药物发现。
-</td>
-</tr>
-<tr>
-<td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E4%BB%99%E6%9E%97%E4%B8%80%E8%81%9A/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="分岔小径上的三小时" /></a>
-</td>
-<td valign="middle">
-<a href="https://zylatent.com/blog/%E4%BB%99%E6%9E%97%E4%B8%80%E8%81%9A/"><strong>分岔小径上的三小时</strong></a><br/>
-<sub>2026-11-21</sub><br/>
-苏州校区住了半学期之后，趁运动会的机会回了一趟仙林，感慨颇多
 </td>
 </tr>
 </table>
