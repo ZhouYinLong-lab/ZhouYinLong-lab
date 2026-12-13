@@ -96,7 +96,17 @@
 <table>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="一个工人读历史的疑问" /></a>
+<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录" /></a>
+</td>
+<td valign="middle">
+<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><strong>给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录</strong></a><br/>
+<sub>2026-12-12</sub><br/>
+记录连续向 Cherry Studio、Dify 官方插件库和 LiteLLM 提交 5 个上游 PR 时的源码定位方式、目录不变量校验与价格表单测排雷过程。
+</td>
+</tr>
+<tr>
+<td width="196" align="center" valign="middle">
+<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="一个工人读历史的疑问" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><strong>一个工人读历史的疑问</strong></a><br/>
@@ -106,22 +116,12 @@
 </tr>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E8%AE%B0%E5%BD%95%E5%B9%B3%E5%B8%B8%E4%B8%80%E5%A4%A9/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="记录平常一天" /></a>
+<a href="https://zylatent.com/blog/step5-scientific-negative-results-extraction/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="用 Step-5 搭建科研文献负结果抽取管线：Schema 校验与推理档位实测" /></a>
 </td>
 <td valign="middle">
-<a href="https://zylatent.com/blog/%E8%AE%B0%E5%BD%95%E5%B9%B3%E5%B8%B8%E4%B8%80%E5%A4%A9/"><strong>记录平常一天</strong></a><br/>
-<sub>2026-11-28</sub><br/>
-从掌心的一抹殷红，到河岸金黄的银杏与暮色里的喜庆拱门，记一次狼狈却明亮的出行。
-</td>
-</tr>
-<tr>
-<td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/how-drug-molecules-are-found/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="一种药物分子是怎么找到的？" /></a>
-</td>
-<td valign="middle">
-<a href="https://zylatent.com/blog/how-drug-molecules-are-found/"><strong>一种药物分子是怎么找到的？</strong></a><br/>
-<sub>2026-11-25</sub><br/>
-从齐多夫定和奈非那韦的真实研发过程出发，拆开筛选、机制验证、结构设计和人工智能药物发现。
+<a href="https://zylatent.com/blog/step5-scientific-negative-results-extraction/"><strong>用 Step-5 搭建科研文献负结果抽取管线：Schema 校验与推理档位实测</strong></a><br/>
+<sub>2026-12-07</sub><br/>
+基于 Step-Cookbook PR #6 的真实实现，记录如何用 Pydantic v2 严格 Schema 与原文引文定位抽取酶学论文中的阴性实验结果，并对比 low / medium / high 三档 reasoning_effort 的实测表现。
 </td>
 </tr>
 </table>
