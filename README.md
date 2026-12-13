@@ -24,58 +24,58 @@
 <tr>
 <td width="50%" valign="top">
 
-**`01.`** [**南哪助手 · 新手教程**](https://nannahelper.github.io/docs/)
+**`01.`** [**PromptLite-Seg**](https://github.com/ZhouYinLong-lab/PromptLite-Seg)
 
-写给初学者的结构化技术教程，按主题编排学习路径，基于 MkDocs 自动构建并发布。
+基于 PASCAL VOC 2012 全量 1,449 张验证图的零样本提示分割研究：SHA-256 冻结确认性协议、289,800 次 SAM ViT-B 噪声评测、Bootstrap/Holm 统计检验与免训练自适应超像素。
 
-`MkDocs` `技术写作`
+`SAM` `统计评测`
 
 </td>
 <td width="50%" valign="top">
 
-**`02.`** [**寒柳别苑 · my-astro-blog**](https://zylatent.com)
+**`02.`** [**PocketWorld**](https://github.com/ZhouYinLong-lab/Pocket-World-Model)
 
-基于 Astro 搭建的个人数字花园，沉淀技术笔记、项目记录与日常写作（[源码](https://github.com/ZhouYinLong-lab/my-astro-blog)）。
+可复现的 64×64 RGB 世界模型与 Model-Based RL 实验台，研究预测误差、碰撞风险估计与有限视野自适应规划下的想象偏差，含 145 项 CI 测试。
 
-`Astro` `个人网站`
+`World Model` `PyTorch`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**`03.`** [**PromptLite-Seg**](https://github.com/ZhouYinLong-lab/PromptLite-Seg)
+**`03.`** [**OhMyStyle**](https://github.com/ZhouYinLong-lab/OhMyStyle)
 
-在 PASCAL VOC 2012 的 1,449 张验证图像上，系统评估点提示与框提示误差对分割精度的影响。
-
-`计算机视觉` `SAM`
-
-</td>
-<td width="50%" valign="top">
-
-**`04.`** [**OhMyStyle**](https://github.com/ZhouYinLong-lab/OhMyStyle)
-
-将视觉参考整理为结构化风格包，按目标模型编译高质量的图像生成提示词。
+收录 406 个结构化视觉风格包（`art-direction.yaml`），结合模型感知提示词编译与可观测质量校验，提升图像生成风格一致性。
 
 `生成式 AI` `提示词编译`
 
 </td>
+<td width="50%" valign="top">
+
+**`04.`** [**Dog-LittleTools**](https://github.com/ZhouYinLong-lab/Dog-LittleTools)
+
+面向开发者与 GPU 环境的 9 个零依赖 Bash CLI 工具：涵盖原子 GPU 锁与自动选卡、Claude API 费用估算、进程巡检与 `.env` 密钥扫描。
+
+`Bash CLI` `GPU / Infra`
+
+</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**`05.`** [**Latent-Garden**](https://github.com/ZhouYinLong-lab/Latent-Garden)
+**`05.`** [**NanE · 南易**](https://github.com/ZhouYinLong-lab/NanE)
 
-用 Embedding 与 UMAP 将文章投影为可探索的二维语义地图，寒柳别苑是其首个落地案例。
+面向南京大学校园的应急互助全栈平台，支持审核发布、同楼栋优先匹配、PWA 离线支持，配套 242 项自动化测试。
 
-`Embedding` `UMAP`
+`Node.js` `PostgreSQL`
 
 </td>
 <td width="50%" valign="top">
 
 **`06.`** [**NJU_GuLou_Campus**](https://github.com/ZhouYinLong-lab/NJU_GuLou_Campus)
 
-南京大学鼓楼校园开源三维模型，提供可编辑的 Blender 场景、建模脚本与离线查看器。
+南京大学鼓楼校园开源三维模型，提供可编辑的 Blender 场景、建模脚本与离线 GLB 查看器。
 
 `Blender` `GLB`
 
@@ -137,11 +137,6 @@
 | **Dify Official Plugins** · [#4414](https://github.com/langgenius/dify-official-plugins/pull/4414) | 为 StepFun 插件新增 `Step 5` GA 模型支持及 5 档推理强度配置 |
 | **Cherry Studio** · [#26688](https://github.com/CherryHQ/cherry-studio/pull/26688) | 为 `zhipu:glm-5.1` 请求将出站 `temperature` 参数限制在 `[0, 1]` |
 | **Cherry Studio** · [#26633](https://github.com/CherryHQ/cherry-studio/pull/26633) | 为模型注册表新增 StepFun `step-5` GA 支持及 5 档推理强度配置 |
-| **Supabase** · [#47658](https://github.com/supabase/supabase/pull/47658) | 修正故障排查文档中的拼写错误 |
-| **MUI** · [#48785](https://github.com/mui/material-ui/pull/48785) | 修正 CHANGELOG 中的英文拼写问题 |
-| **Just the Docs** · [#1836](https://github.com/just-the-docs/just-the-docs/pull/1836) | 修复 Ruby `strftime` 文档链接 |
-| **Model Context Protocol** · [#3019](https://github.com/modelcontextprotocol/modelcontextprotocol/pull/3019) | 更新 Goose 集成文档链接 |
-| **Apache HertzBeat** · [#4187](https://github.com/apache/hertzbeat/pull/4187) | 跨 16 个文件修正文档与代码注释中的 13 处问题 |
 
 ## GitHub 数据
 
