@@ -33,38 +33,18 @@
 </td>
 <td width="50%" valign="top">
 
-**`02.`** [**PocketWorld**](https://github.com/ZhouYinLong-lab/Pocket-World-Model)
-
-可复现的 64×64 RGB 世界模型与 Model-Based RL 实验台，研究预测误差、碰撞风险估计与有限视野自适应规划下的想象偏差，含 145 项 CI 测试。
-
-`World Model` `PyTorch`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**`03.`** [**OhMyStyle**](https://github.com/ZhouYinLong-lab/OhMyStyle)
+**`02.`** [**OhMyStyle**](https://github.com/ZhouYinLong-lab/OhMyStyle)
 
 收录 406 个结构化视觉风格包（`art-direction.yaml`），结合模型感知提示词编译与可观测质量校验，提升图像生成风格一致性。
 
 `生成式 AI` `提示词编译`
 
 </td>
-<td width="50%" valign="top">
-
-**`04.`** [**Dog-LittleTools**](https://github.com/ZhouYinLong-lab/Dog-LittleTools)
-
-面向开发者与 GPU 环境的 9 个零依赖 Bash CLI 工具：涵盖原子 GPU 锁与自动选卡、Claude API 费用估算、进程巡检与 `.env` 密钥扫描。
-
-`Bash CLI` `GPU / Infra`
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**`05.`** [**NanE · 南易**](https://github.com/ZhouYinLong-lab/NanE)
+**`03.`** [**NanE · 南易**](https://github.com/ZhouYinLong-lab/NanE)
 
 面向南京大学校园的应急互助全栈平台，支持审核发布、同楼栋优先匹配、PWA 离线支持，配套 242 项自动化测试。
 
@@ -73,11 +53,31 @@
 </td>
 <td width="50%" valign="top">
 
-**`06.`** [**NJU_GuLou_Campus**](https://github.com/ZhouYinLong-lab/NJU_GuLou_Campus)
+**`04.`** [**南哪助手 · 新手教程**](https://nannahelper.github.io/docs/)
+
+写给初学者的结构化技术教程，按主题编排学习路径，基于 MkDocs 自动构建并发布。
+
+`MkDocs` `技术写作`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**`05.`** [**NJU_GuLou_Campus**](https://github.com/ZhouYinLong-lab/NJU_GuLou_Campus)
 
 南京大学鼓楼校园开源三维模型，提供可编辑的 Blender 场景、建模脚本与离线 GLB 查看器。
 
 `Blender` `GLB`
+
+</td>
+<td width="50%" valign="top">
+
+**`06.`** [**寒柳别苑 · my-astro-blog**](https://zylatent.com)
+
+基于 Astro 搭建的个人数字花园，沉淀技术笔记、项目记录与日常写作（[源码](https://github.com/ZhouYinLong-lab/my-astro-blog)）。
+
+`Astro` `个人网站`
 
 </td>
 </tr>
