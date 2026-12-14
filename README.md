@@ -142,10 +142,10 @@
 
 <!-- STATS-START -->
 <p align="center">
-<a href="https://github.com/ZhouYinLong-lab?tab=repositories"><img src="https://img.shields.io/badge/Repos-42-059669?style=flat-square&labelColor=0D1117" alt="Public Repos" /></a>
-<a href="https://github.com/ZhouYinLong-lab?tab=repositories"><img src="https://img.shields.io/badge/Stars-110-0D9488?style=flat-square&labelColor=0D1117" alt="Public Stars" /></a>
-<a href="https://github.com/ZhouYinLong-lab"><img src="https://img.shields.io/badge/Commits_%281y%29-3827-059669?style=flat-square&labelColor=0D1117" alt="Commits in past year" /></a>
-<a href="https://github.com/pulls?q=is%3Apr+author%3AZhouYinLong-lab+is%3Amerged"><img src="https://img.shields.io/badge/Merged_PRs-70-0D9488?style=flat-square&labelColor=0D1117" alt="Merged PRs" /></a>
+<a href="https://github.com/ZhouYinLong-lab?tab=repositories"><img src="https://img.shields.io/badge/Repos-46-059669?style=flat-square&labelColor=0D1117" alt="Public Repos" /></a>
+<a href="https://github.com/ZhouYinLong-lab?tab=repositories"><img src="https://img.shields.io/badge/Stars-118-0D9488?style=flat-square&labelColor=0D1117" alt="Public Stars" /></a>
+<a href="https://github.com/ZhouYinLong-lab"><img src="https://img.shields.io/badge/Commits_%281y%29-3856-059669?style=flat-square&labelColor=0D1117" alt="Commits in past year" /></a>
+<a href="https://github.com/pulls?q=is%3Apr+author%3AZhouYinLong-lab+is%3Amerged"><img src="https://img.shields.io/badge/Merged_PRs-72-0D9488?style=flat-square&labelColor=0D1117" alt="Merged PRs" /></a>
 <a href="https://github.com/ZhouYinLong-lab?tab=followers"><img src="https://img.shields.io/badge/Followers-22-059669?style=flat-square&labelColor=0D1117" alt="Followers" /></a>
 </p>
 <p align="center"><sub>由 GitHub Actions 每周从 GitHub API 自动同步</sub></p>
