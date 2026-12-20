@@ -96,7 +96,17 @@
 <table>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录" /></a>
+<a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="火苗越过手套，风从侧面吹来" /></a>
+</td>
+<td valign="middle">
+<a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><strong>火苗越过手套，风从侧面吹来</strong></a><br/>
+<sub>2026-12-20</sub><br/>
+从一支破伤风疫苗到只过网三颗的排球发球考，两周的磨损接踵而至。我拒绝用“运气差”来敷衍这些琐碎的疼痛，也不愿交出对生活的解释权。直到晚会上那场毫无征兆的中奖降临，压抑的云层才悄然松动——原来偶然性并非向下的单行道，风向要变时，从不提前打招呼。
+</td>
+</tr>
+<tr>
+<td width="196" align="center" valign="middle">
+<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><strong>给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录</strong></a><br/>
@@ -106,22 +116,12 @@
 </tr>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="一个工人读历史的疑问" /></a>
+<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="一个工人读历史的疑问" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><strong>一个工人读历史的疑问</strong></a><br/>
 <sub>2026-12-10</sub><br/>
 从底比斯到万里长城，追问史书没有记下的那些人。
-</td>
-</tr>
-<tr>
-<td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/step5-scientific-negative-results-extraction/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="用 Step-5 搭建科研文献负结果抽取管线：Schema 校验与推理档位实测" /></a>
-</td>
-<td valign="middle">
-<a href="https://zylatent.com/blog/step5-scientific-negative-results-extraction/"><strong>用 Step-5 搭建科研文献负结果抽取管线：Schema 校验与推理档位实测</strong></a><br/>
-<sub>2026-12-07</sub><br/>
-基于 Step-Cookbook PR #6 的真实实现，记录如何用 Pydantic v2 严格 Schema 与原文引文定位抽取酶学论文中的阴性实验结果，并对比 low / medium / high 三档 reasoning_effort 的实测表现。
 </td>
 </tr>
 </table>
