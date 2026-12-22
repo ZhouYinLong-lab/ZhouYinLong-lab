@@ -96,7 +96,17 @@
 <table>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="火苗越过手套，风从侧面吹来" /></a>
+<a href="https://zylatent.com/blog/%E4%BD%95%E4%B8%BA%E5%B9%B3%E5%87%A1/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="《何为平凡》：被写进“等”字里的人，也算数" /></a>
+</td>
+<td valign="middle">
+<a href="https://zylatent.com/blog/%E4%BD%95%E4%B8%BA%E5%B9%B3%E5%87%A1/"><strong>《何为平凡》：被写进“等”字里的人，也算数</strong></a><br/>
+<sub>2026-12-21</sub><br/>
+子非秋月的视频《何为平凡》原声逐字稿：从月亮、被写进“等”字里的普通人，到方圆和母亲的小本子，讨论我们为什么害怕平凡，以及一个人是否需要用不平凡来证明自己。
+</td>
+</tr>
+<tr>
+<td width="196" align="center" valign="middle">
+<a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="火苗越过手套，风从侧面吹来" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><strong>火苗越过手套，风从侧面吹来</strong></a><br/>
@@ -106,22 +116,12 @@
 </tr>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录" /></a>
+<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><strong>给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录</strong></a><br/>
 <sub>2026-12-12</sub><br/>
 记录连续向 Cherry Studio、Dify 官方插件库和 LiteLLM 提交 5 个上游 PR 时的源码定位方式、目录不变量校验与价格表单测排雷过程。
-</td>
-</tr>
-<tr>
-<td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="一个工人读历史的疑问" /></a>
-</td>
-<td valign="middle">
-<a href="https://zylatent.com/blog/%E5%B8%83%E8%8E%B1%E5%B8%8C%E7%89%B9-%E4%B8%80%E4%B8%AA%E5%B7%A5%E4%BA%BA%E8%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E7%96%91%E9%97%AE/"><strong>一个工人读历史的疑问</strong></a><br/>
-<sub>2026-12-10</sub><br/>
-从底比斯到万里长城，追问史书没有记下的那些人。
 </td>
 </tr>
 </table>
