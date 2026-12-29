@@ -96,7 +96,17 @@
 <table>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E4%BD%95%E4%B8%BA%E5%B9%B3%E5%87%A1/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="《何为平凡》：被写进“等”字里的人，也算数" /></a>
+<a href="https://zylatent.com/blog/%E5%86%8D%E8%A7%81%E4%BA%86%E6%89%80%E6%9C%89%E7%9A%84%E5%81%9A%E9%A2%98%E6%97%B6%E4%BB%A3/"><img src="./assets/blog/post-1.webp" width="180" height="101" alt="【转载】再见了，所有的做题时代" /></a>
+</td>
+<td valign="middle">
+<a href="https://zylatent.com/blog/%E5%86%8D%E8%A7%81%E4%BA%86%E6%89%80%E6%9C%89%E7%9A%84%E5%81%9A%E9%A2%98%E6%97%B6%E4%BB%A3/"><strong>【转载】再见了，所有的做题时代</strong></a><br/>
+<sub>2026-12-24</sub><br/>
+叶小十同学《梗外之音》第 24 期字幕逐字稿。甲和乙这些年省下来的时间到底都去哪了？
+</td>
+</tr>
+<tr>
+<td width="196" align="center" valign="middle">
+<a href="https://zylatent.com/blog/%E4%BD%95%E4%B8%BA%E5%B9%B3%E5%87%A1/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="《何为平凡》：被写进“等”字里的人，也算数" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/%E4%BD%95%E4%B8%BA%E5%B9%B3%E5%87%A1/"><strong>《何为平凡》：被写进“等”字里的人，也算数</strong></a><br/>
@@ -106,22 +116,12 @@
 </tr>
 <tr>
 <td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><img src="./assets/blog/post-2.webp" width="180" height="101" alt="火苗越过手套，风从侧面吹来" /></a>
+<a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="火苗越过手套，风从侧面吹来" /></a>
 </td>
 <td valign="middle">
 <a href="https://zylatent.com/blog/%E7%81%AB%E8%8B%97%E8%B6%8A%E8%BF%87%E6%89%8B%E5%A5%97-%E9%A3%8E%E4%BB%8E%E4%BE%A7%E9%9D%A2%E5%90%B9%E6%9D%A5/"><strong>火苗越过手套，风从侧面吹来</strong></a><br/>
 <sub>2026-12-20</sub><br/>
 从一支破伤风疫苗到只过网三颗的排球发球考，两周的磨损接踵而至。我拒绝用“运气差”来敷衍这些琐碎的疼痛，也不愿交出对生活的解释权。直到晚会上那场毫无征兆的中奖降临，压抑的云层才悄然松动——原来偶然性并非向下的单行道，风向要变时，从不提前打招呼。
-</td>
-</tr>
-<tr>
-<td width="196" align="center" valign="middle">
-<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><img src="./assets/blog/post-3.webp" width="180" height="101" alt="给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录" /></a>
-</td>
-<td valign="middle">
-<a href="https://zylatent.com/blog/upstream-prs-cherry-studio-dify-litellm/"><strong>给 Cherry Studio、Dify 和 LiteLLM 提上游 PR：大仓排查与边界修复记录</strong></a><br/>
-<sub>2026-12-12</sub><br/>
-记录连续向 Cherry Studio、Dify 官方插件库和 LiteLLM 提交 5 个上游 PR 时的源码定位方式、目录不变量校验与价格表单测排雷过程。
 </td>
 </tr>
 </table>
